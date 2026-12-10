@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <g opacity="0.14" stroke="#93c5fd" stroke-width="1">
+    <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800 M160 0 V500 M320 0 V500 M480 0 V500 M640 0 V500"/>
+  </g>
+  <path d="M 110 250 C 110 175, 220 175, 230 250 C 220 325, 110 325, 110 250 Z M 275 390 C 310 300, 390 270, 520 155 M 275 110 C 310 200, 390 230, 520 345" fill="none" stroke="url(#accent1)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="170" cy="194" r="6" fill="#38bdf8"/>
+  <circle cx="348" cy="296" r="6" fill="#34d399"/>
+  <circle cx="442" cy="204" r="6" fill="#fbbf24"/>
+  <rect x="440" y="68" width="310" height="364" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" opacity="0.92"/>
+  <text x="466" y="114" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="16" font-weight="bold">BSD HIGHER-RANK LEAN 4</text>
+  <text x="466" y="152" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="bold">15 Modules · 49 Theorems</text>
+  <text x="466" y="186" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="15">0 sorry · 0 custom axioms</text>
+  <line x1="466" y1="212" x2="724" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <text x="466" y="246" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="14">• Iwasawa Pinch: corank = ord = r</text>
+  <text x="466" y="276" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="14">• 1D Strict-Selmer Collapse</text>
+  <text x="466" y="306" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="14">• Symplectic Sha[2]=4 &amp; Sturm</text>
+  <text x="466" y="336" fill="#34d399" font-family="ui-monospace,monospace" font-size="14">• U·M = I_5 + 5·Q (19047851a1)</text>
+  <rect x="466" y="366" width="256" height="38" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="594" y="390" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace,monospace" font-size="14" font-weight="bold">72 Curves · Ranks r = 2 .. 5</text>
+</svg>

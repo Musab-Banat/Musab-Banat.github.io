@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06202a"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <polyline points="80,350 170,310 250,330 330,220 400,260" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="170" cy="310" r="7" fill="#99f6e4"/>
+  <circle cx="330" cy="220" r="8" fill="#fbbf24"/>
+  <circle cx="400" cy="260" r="7" fill="#38bdf8"/>
+  <path d="M 195 145 h 30 v -30 h 30 v 30 h 30 v 30 h -30 v 30 h -30 v -30 h -30 z" fill="#14b8a6" opacity="0.85"/>
+  <rect x="430" y="68" width="320" height="364" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2" opacity="0.92"/>
+  <text x="456" y="114" fill="#2dd4bf" font-family="ui-monospace,monospace" font-size="16" font-weight="bold">JORDAN CDC · PUBLIC HEALTH</text>
+  <text x="456" y="152" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="bold">Epidemiological Surveillance</text>
+  <text x="456" y="186" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="15">JCDC Amman · PHI Directorate</text>
+  <line x1="456" y1="212" x2="724" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <text x="456" y="246" fill="#e2e8f0" font-family="sans-serif" font-size="15">• Outbreak Intelligence &amp; One Health</text>
+  <text x="456" y="278" fill="#e2e8f0" font-family="sans-serif" font-size="15">• IJERPH (2026) Environmental Health</text>
+  <text x="456" y="310" fill="#e2e8f0" font-family="sans-serif" font-size="15">• New Microbes (2024) Biosecurity</text>
+  <text x="456" y="342" fill="#e2e8f0" font-family="sans-serif" font-size="15">• IJGM (2021) Diabetes Risk Scores</text>
+  <rect x="456" y="366" width="268" height="38" rx="8" fill="#1e293b" stroke="#2dd4bf"/>
+  <text x="590" y="390" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace,monospace" font-size="14" font-weight="bold">ORCID: 0000-0001-9132-3849</text>
+</svg>

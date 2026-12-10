@@ -1,24 +1,26 @@
 {
   "basics": {
     "name": "Mus'ab Ziad Moh'd Banat",
-    "label": "M.D., Research Assistant at The Hashemite University",
+    "label": "M.D. | Epidemiological Surveillance Physician (Jordan CDC) & Lean 4 Researcher",
     "picture": "https://Musab-Banat.github.io/images/profile.JPG",
-    "email": "mossab748@gmail.com / mossab@med.hu.edu.jo",
+    "email": "mossab748@gmail.com",
     "phone": "+962797958771",
-    "website": "https://musab-banat.github.io/bio/",
-    "summary": "Jordanian physician and highest Jordanian in terms of Wikipedia contributions being the 5th most active Arab editor in Arabic Wikipedia. I translate medical and scientific articles. Wikipedia education program team leader at the hashemite university in Jordan and Wikipedia campus ambassador. founder & chairperson of Digital Arabic Content Club. Board member at wikiproject med foundation.",
+    "website": "https://Musab-Banat.github.io/",
+    "orcid": "0000-0001-9132-3849",
+    "scholar": "https://scholar.google.com/citations?user=DqU_QuwAAAAJ&hl=en",
+    "summary": "Jordanian physician (M.D., The Hashemite University) working in the Epidemiological Surveillance Directorate at the Jordan Center for Disease Control (JCDC), with postgraduate training in Public Health Emergency Management and Environmental Health. Alongside medicine and open-knowledge leadership (JDACA, WikiProject Med, WikiJournal of Medicine), I build machine-checked Lean 4 formalizations and numerical verification suites across 3D Navier–Stokes PDEs and higher-rank Birch–Swinnerton-Dyer arithmetic.",
     "location": {
       "address": "Al-Rusaifa",
       "postalCode": "",
-      "city": "Zarqa",
-      "countryCode": "",
+      "city": "Zarqa / Amman",
+      "countryCode": "JO",
       "region": "Jordan"
     },
     "profiles": [
       {
-        "network": "facebook",
-        "username": "mossab.banat",
-        "url": "https://www.facebook.com/mossab.banat"
+        "network": "github",
+        "username": "Musab-Banat",
+        "url": "https://github.com/Musab-Banat"
       },
       {
         "network": "linkedin",
@@ -26,176 +28,325 @@
         "url": "https://www.linkedin.com/in/mossab-banat-5725bb136/"
       },
       {
+        "network": "facebook",
+        "username": "mossab.banat",
+        "url": "https://www.facebook.com/mossab.banat"
+      },
+      {
         "network": "instagram",
         "username": "mossabbanat",
-        "url": "http://instagram.com/mossabbanat"
+        "url": "https://instagram.com/mossabbanat"
       }
     ]
   },
   "interests": [
     {
-      "name": "Medicine",
+      "name": "Epidemiology & Public Health",
       "keywords": [
-        "Healthcare",   
+        "Epidemiological Surveillance",
+        "Public Health Intelligence",
+        "Emergency Management",
+        "Environmental Health"
       ]
     },
     {
-      "name": "Wikipedia",
+      "name": "Formal Verification & Mathematics",
       "keywords": [
-        "Translation",
-         "Editing Wikipedia"
+        "Lean 4 / Mathlib4",
+        "Birch–Swinnerton-Dyer Conjecture",
+        "3D Navier–Stokes Turbulence",
+        "Computer-Assisted Proofs"
       ]
     },
     {
-      "name": "Non-Profit",
+      "name": "Knowledge Graphs & Open Medicine",
       "keywords": [
-        "Leadership"
+        "Wikidata",
+        "Semantic Web",
+        "Logical Constraints",
+        "Arabic Medical Content"
       ]
     }
   ],
   "skills": [
     {
-      "name": "Microsoft",
+      "name": "Public Health & Clinical Medicine",
       "level": "",
       "keywords": [
-        "PowerPoint",
-        "Excel",
-        "Word",
-        "Access",
-        "Front Page"
+        "Epidemiological Surveillance (JCDC)",
+        "Public Health Intelligence (PHI)",
+        "Outbreak Preparedness",
+        "Environmental Health Risk Assessment",
+        "Clinical Skills Examination & Medical Education"
       ]
     },
     {
-      "name": "Internet",
+      "name": "Formal Verification & Scientific Computing",
       "level": "",
       "keywords": [
-        "Wikipedia education program team leader at Hashemite University in Jordan.",
-        "Wikipedia education program team leader at Wikimedia Levant.",
-        "Member of the Wikimedia OTRS team.",
-        "Mass message sender on meta wiki. ",
-        "Administrator on the Arabic Wikipedia, Wiktionary, Wikibooks and Wikisource. I am also bureaucrat and interface-admin on the Arabic Wikisource. - Wikipedia education program campus ambassador.",
-        "Wikipedia education program online ambassador.",
-         "Kiwix ambassador.",
-        "Was involved in creating of an offline medical Wikipedia app in Arabic (translated the interface).",
-         "Long-term mobile version editor through Wikipedia Zero project.",
-        "Member of Wikimedians of the Levant since April 2015.",
-        "Member of Wikipedia & Education User Group since April 2018. - Member of Wiki Project Med foundation since July 2017. ",
-        "Board of Wiki Project Med foundation since March 2019. ",
-        "Associate editor at WikiJournal of Medicine since December 2018. - File mover, autopatrolled and extended uploader on Wikimedia Commons. - Ranked as 8th Top medical editor in 2015 among global medical editors on  Wikipedia and I was ranked 40th in the Top medical editors list in 2016, 10th in  2017 and 16th in 2018. Also, in the beginning of my contribution on Wikipedia I  was ranked as 58th Top medical editor in 2014 as the highest Arabic medical editor  in all three consecutive years (2014-2015-2016) and the second highest Arabic  medical editor at 2017 and 2018.", 
-        "Ranked 4th on List of Wikipedians by number of edits on Arabic Wikipedia  with more than 161,700 contributions/edits on Arabic Wikipedia (I am the 4th most  active editor in the Arab world) .  ",
-        "Created more than 1100 articles on Arabic Wikipedia. ",
-        "Made over 9,200 edits on English Wikipedia and over 197,005 global  contributions in all Wikimedia projects.  ",
-        "Participated in the Proofreading of Arabic version of WMF machine translation  survey. ",
-        "Won the Jordan Academy of Arabic award - first rank – for internet-based  language initiatives at the level of the country. ",
-
+        "Lean 4 & Mathlib4",
+        "PARI/GP (Elliptic Curves & Modular Symbols)",
+        "Python (NumPy, SciPy, mpmath Interval Arithmetic)",
+        "Pseudo-Spectral 3D DNS & Discrete Adjoints",
+        "LaTeX & Reproducible CI (GitHub Actions)"
+      ]
+    },
+    {
+      "name": "Semantic Web & Open Knowledge Leadership",
+      "level": "",
+      "keywords": [
+        "Wikidata & SPARQL Biomedical Modeling",
+        "Knowledge Graph Constraint Validation",
+        "Arabic Wikipedia / Wiktionary / Wikisource / Wikibooks Administration",
+        "Arabic Medical Translation & Open Educational Resources"
       ]
     }
   ],
   "education": [
     {
-      "institution": "Faculty of Medicine The Hashemite University",
-      "area": "Medicine (MD)",
-      "studyType": " Medicine Bachelor (Faculty of medicine)",
-      "startDate": "2013",
-      "endDate": "2020",
+      "institution": "Université Mundiapolis (Casablanca, Morocco)",
+      "area": "Public Health Emergency Management",
+      "studyType": "Executive Master",
+      "startDate": "2025-04-15",
+      "endDate": "2026-07-31",
       "gpa": "",
-      "courses": [
-      ]
+      "courses": []
+    },
+    {
+      "institution": "Ajloun National University (Ajloun, Jordan)",
+      "area": "Environmental Health",
+      "studyType": "Professional Diploma",
+      "startDate": "2025-04-15",
+      "endDate": "2026-01-15",
+      "gpa": "",
+      "courses": []
+    },
+    {
+      "institution": "Faculty of Medicine, The Hashemite University",
+      "area": "Medicine (M.D.)",
+      "studyType": "Bachelor of Medicine",
+      "startDate": "2014-01-01",
+      "endDate": "2020-06-30",
+      "gpa": "",
+      "courses": []
     },
     {
       "institution": "Al-Rusaifa Secondary School for Boys",
-      "area": "Medicine (MD)",
-      "studyType": "GSCE",
+      "area": "Science Stream",
+      "studyType": "GSCE (98.2%)",
       "startDate": "2013",
       "endDate": "",
       "gpa": "98.2%",
-      "courses": [
-      ]
+      "courses": []
     }
   ],
   "work": [
     {
-      "company": "Jordan Ministry of Health, at Prince Faisal Bin al Husain Hospital and Zarqa Governmental Hospital",
-      "position": "Medical Internship",
-      "website": "https://corona.moh.gov.jo/en",
-      "startDate": "2020",
+      "company": "Jordan Center for Disease Control (JCDC), Amman",
+      "position": "Medical Doctor (Public Health Intelligence Role) — Epidemiological Surveillance Directorate",
+      "website": "https://jcdc.gov.jo/",
+      "startDate": "2024-06-10",
       "endDate": "Present",
-      "summary": "",
-      "highlights": [
-      ]
+      "summary": "Public health intelligence, epidemiological surveillance, outbreak readiness, and applied public health research.",
+      "highlights": []
+    },
+    {
+      "company": "The Hashemite University, Faculty of Medicine",
+      "position": "Teaching and Research Assistant (Clinical Skills Testing & Examination Center)",
+      "website": "https://hu.edu.jo/",
+      "startDate": "2021-03-01",
+      "endDate": "2024-06-13",
+      "summary": "Clinical teaching, objective structured clinical skills testing, and biomedical research.",
+      "highlights": []
+    },
+    {
+      "company": "The Hashemite University, Faculty of Pharmaceutical Sciences",
+      "position": "Research Assistant",
+      "website": "https://hu.edu.jo/fac/?facid=58000000",
+      "startDate": "2020-10-01",
+      "endDate": "2021-02-01",
+      "summary": "Research assistant at the Faculty of Pharmaceutical Sciences.",
+      "highlights": []
+    },
+    {
+      "company": "The Hashemite University, Faculty of Allied Health Sciences",
+      "position": "Research Assistant (Applied Medical Sciences)",
+      "website": "https://hu.edu.jo/fac/?facid=63000000",
+      "startDate": "2020-09-01",
+      "endDate": "2021-02-01",
+      "summary": "Research assistant in the Department of Laboratory Medical Sciences.",
+      "highlights": []
     },
     {
       "company": "The Hashemite University",
       "position": "University Council Member",
       "website": "https://hu.edu.jo/",
       "startDate": "2020",
-      "endDate": "Present",
+      "endDate": "",
       "summary": "",
       "highlights": [
-        "Alumni Representative",
+        "Alumni Representative"
       ]
     },
-        {
-      "company": "The Hashemite University Faculty of Allied Health Sciences",
-      "position": "Research Assistant",
-      "website": "https://orcid.org/0000-0001-9132-3849",
+    {
+      "company": "Jordan Ministry of Health (Prince Faisal Bin Al Hussein Hospital & Zarqa Governmental Hospital)",
+      "position": "Medical Internship",
+      "website": "https://moh.gov.jo/",
       "startDate": "2020",
       "endDate": "2021",
-      "summary": "Research Assistant at College of the Applied Medical Sciences and at the College of Pharmacy.",
-      "highlights": [
-      ]
+      "summary": "Clinical medical internship rotations in Zarqa and Amman governorates.",
+      "highlights": []
     }
   ],
   "volunteer": [
     {
-      "organization": "Wikimedia Medicine, Newyork, NY, US",
-      "website": "",
-      "position":  "Board member",
-      "startDate":  "2019",
-      "endDate": "",
-      "summary":  "",
-      "highlights":  [
-      ]
-    },
-        {
-      "organization": "Wikijournal of Medicine, San Francisco , US",
-      "website": "",
-      "position":  " Associate Editor",
-      "startDate":  "2019",
-      "endDate": "",
-      "summary":  "",
-      "highlights":  [
-      ]
+      "organization": "Jordanian Digital Arabic Content Association (JDACA)",
+      "website": "https://orcid.org/0000-0001-9132-3849",
+      "position": "Founder & President",
+      "startDate": "2021-03",
+      "endDate": "Present",
+      "summary": "Advancing digital Arabic scientific and medical content, open education, and Wikipedia literacy.",
+      "highlights": []
     },
     {
-      "organization": "Wikimedia Foundation, San Francisco, California, US",
-      "website": "",
-      "position": "",
-      "startDate": "2013",
-      "endDate": "",
-      "summary": "",
-      "highlights": [
-      ]
+      "organization": "Wiki Project Med Foundation, New York, NY",
+      "website": "https://meta.wikimedia.org/wiki/Wiki_Project_Med",
+      "position": "Board Member",
+      "startDate": "2019-03",
+      "endDate": "Present",
+      "summary": "Board governance for global open-access medical knowledge on Wikipedia and offline Kiwix initiatives.",
+      "highlights": []
     },
-        {
-      "organization": "Arabic digital content student club in the deanship of student affairs at Hashemite University.",
-      "website": "",
-      "position": "Founder and president",
-      "startDate": "",
+    {
+      "organization": "WikiJournal of Medicine, San Francisco, CA",
+      "website": "https://en.wikiversity.org/wiki/WikiJournal_of_Medicine/Editors",
+      "position": "Associate Editor",
+      "startDate": "2018-12",
+      "endDate": "Present",
+      "summary": "Peer-reviewed open-access medical publishing and editorial coordination.",
+      "highlights": []
+    },
+    {
+      "organization": "Wikimedia Foundation (Arabic Wikipedia, Wiktionary, Wikibooks & Wikisource)",
+      "website": "https://meta.wikimedia.org/",
+      "position": "Administrator, Bureaucrat & Medical Editor",
+      "startDate": "2013-12",
+      "endDate": "Present",
+      "summary": "Wikipedia Education Program team leader (Hashemite University & Wikimedia Levant), Wikimedia OTRS team member, Kiwix ambassador, and coordinator of the offline Arabic medical Wikipedia app and WHO essential medicines translation.",
+      "highlights": []
+    },
+    {
+      "organization": "Arabic Digital Content Student Club, The Hashemite University",
+      "website": "https://hu.edu.jo/",
+      "position": "Founder & President",
+      "startDate": "2017",
       "endDate": "",
-      "summary": "",
-      "highlights": [
-      ]
+      "summary": "Initiated the student club and contributed to establishing the MOU between the Wikimedia Foundation and Hashemite University.",
+      "highlights": []
+    }
+  ],
+  "publications": [
+    {
+      "name": "Formalized Iwasawa Valuation Pinches, Strict-Selmer Dimensional Collapse, Symplectic Visibility, and Universal Exterior-Power Certificates for Elliptic Curves up to Analytic Rank 5",
+      "author": "Mus'ab Banat",
+      "publisher": "GitHub Software & Preprint Release (v1.0.0)",
+      "releaseDate": "2026-12-10",
+      "website": "https://github.com/Musab-Banat/bsd-higher-rank-lean4",
+      "summary": "15 Lean 4 modules (49 sorry-free theorems, zero custom axioms) plus PARI/GP 72-curve verification across analytic ranks 2–5, including rank-2 #Sha=4 curves and minimal rank-5 curve 19047851a1."
+    },
+    {
+      "name": "Autonomous Co-Moving R^3 Leray–Navier–Stokes Solvers, Exact Discrete Adjoints, SO(3) Symmetry Comparisons, and 35 Formal Lean 4 Proofs for Vortex-Relay Structures",
+      "author": "Mus'ab Banat",
+      "publisher": "Zenodo & GitHub (v4.1.2, DOI: 10.5281/zenodo.25050648)",
+      "releaseDate": "2026-12-02",
+      "website": "https://doi.org/10.5281/zenodo.25050648",
+      "summary": "20-stage open-space 3D Navier–Stokes computational suite, discrete adjoints, 133-bit interval Schur–Neumann diagnostics, and 35 sorry-free Lean 4 + Mathlib4 theorems."
+    },
+    {
+      "name": "Climate Change Perceptual Awareness, Climate-Related Anxiety, and Perceived Impacts of Climate Change Among University Students in Jordan: Findings from a Multi-University Cross-Sectional Study",
+      "author": "Ala'a B. Al-Tammemi, ..., Mus'ab Banat, et al.",
+      "publisher": "International Journal of Environmental Research and Public Health (DOI: 10.3390/ijerph23050649)",
+      "releaseDate": "2026-05",
+      "website": "https://doi.org/10.3390/ijerph23050649",
+      "summary": "Multi-university cross-sectional study evaluating climate change perceptual awareness, climate-related anxiety, and perceived health impacts among students in Jordan."
+    },
+    {
+      "name": "Newcastle disease outbreak in the state of Rio Grande do Sul, Brazil 2024: Is there any impact on Jordan as one of the major importers of Brazilian poultry?",
+      "author": "Ala'a B. Al-Tammemi, Mus'ab Banat",
+      "publisher": "New Microbes and New Infections, 62:101498 (DOI: 10.1016/j.nmni.2024.101498)",
+      "releaseDate": "2024-10",
+      "website": "https://doi.org/10.1016/j.nmni.2024.101498",
+      "summary": "Public health intelligence and One Health risk assessment from JCDC evaluating cross-border biosecurity implications for Jordan."
+    },
+    {
+      "name": "Machine Learning for Healthcare: A Bibliometric Study of Contributions from Africa",
+      "author": "Houcemeddine Turki, ..., Mus'ab Banat, et al.",
+      "publisher": "Preprints.org (DOI: 10.20944/preprints202302.0010.v2)",
+      "releaseDate": "2023-02",
+      "website": "https://doi.org/10.20944/preprints202302.0010.v2",
+      "summary": "Bibliometric mapping of research capacity, collaboration networks, and machine learning applications in African healthcare."
+    },
+    {
+      "name": "Using logical constraints to validate statistical information about disease outbreaks in collaborative knowledge graphs: the case of COVID-19 epidemiology in Wikidata",
+      "author": "Houcemeddine Turki, ..., Mus'ab Banat, et al.",
+      "publisher": "PeerJ Computer Science (DOI: 10.7717/peerj-cs.1085)",
+      "releaseDate": "2022-09",
+      "website": "https://doi.org/10.7717/peerj-cs.1085",
+      "summary": "Formal logical constraints (ShEx / SPARQL invariants) validating epidemiological statistics in Wikidata during the COVID-19 pandemic."
+    },
+    {
+      "name": "Representing COVID-19 information in collaborative knowledge graphs: The case of Wikidata",
+      "author": "Houcemeddine Turki, ..., Mus'ab Banat, et al.",
+      "publisher": "Semantic Web, 13(2):233–264 (DOI: 10.3233/SW-210444)",
+      "releaseDate": "2022-02",
+      "website": "https://doi.org/10.3233/SW-210444",
+      "summary": "Semantic ontology architecture and crowdsourced modeling of clinical, epidemiological, and research outputs on Wikidata."
+    },
+    {
+      "name": "The effect of phosphogypsum on stabilizing clay soil and improving its properties for use as foundation soil",
+      "author": "Mai Yahya Maaitah, Mus'ab Ziad Banat",
+      "publisher": "Journal of Metals, Materials and Minerals (JMMM), 31(3) (DOI: 10.55713/jmmm.v31i3.976)",
+      "releaseDate": "2021-09",
+      "website": "https://doi.org/10.55713/jmmm.v31i3.976",
+      "summary": "Experimental evaluation of phosphogypsum stabilization on expansive clay soil properties for foundation engineering in Jordan."
+    },
+    {
+      "name": "Adapting Diabetes Risk Scores for Jordan",
+      "author": "Amjad Al Shdaifat, Yousef Khader, Muwafag Al Hyari, Omar Shatnawi, Mus'ab Banat",
+      "publisher": "International Journal of General Medicine (DOI: 10.2147/IJGM.S321063)",
+      "releaseDate": "2021",
+      "website": "https://doi.org/10.2147/IJGM.S321063",
+      "summary": "Clinical evaluation and adaptation of international type-2 diabetes risk screening scores for the Jordanian population."
+    }
+  ],
+  "awards": [
+    {
+      "title": "Jordan Academy of Arabic Award — First Rank for Internet-Based Language Initiatives",
+      "awarder": "Jordan Academy of Arabic (National Distinction)",
+      "date": "",
+      "summary": "Awarded first rank nationwide for Arabic digital medical and scientific content initiatives."
+    },
+    {
+      "title": "Top Global & Arabic Wikipedia Medical Editor Rankings",
+      "awarder": "WikiProject Med / Wikimedia",
+      "date": "2014–2018",
+      "summary": "Ranked 8th global medical editor (2015), 10th (2017), 16th (2018), 40th (2016), and 58th (2014); 1st Arabic medical editor (2014–2016) and 2nd (2017–2018)."
+    },
+    {
+      "title": "Top Contributors to Arabic Wikipedia (Over 197,000 Global Wikimedia Contributions)",
+      "awarder": "Wikimedia Community",
+      "date": "2013–Present",
+      "summary": "Over 161,700 contributions and 1,100+ created articles on Arabic Wikipedia (4th–5th most active contributor in the Arab world) plus 9,200+ edits on English Wikipedia."
     }
   ],
   "references": [
     {
       "name": "Dr. Aiman Al Sharei",
-      "reference": "A. Professor of Anatomy and histology/ head of clinical skills testing &  examination center and Assistant Dean for Clinical Affairs, Hashemite University. Contact  information: aiman@hu.edu.jo or aiman_alsharei@yahoo.com.",
+      "reference": "Associate Professor of Anatomy and Histology, Head of Clinical Skills Testing & Examination Center and Assistant Dean for Clinical Affairs, The Hashemite University (aiman@hu.edu.jo)."
     },
-        {
+    {
       "name": "Dr. James Heilman",
-      "reference": "Emergency Physician, and Trustee, Board of Trustees, Wikimedia  Foundation, e-mail: jmh649@gmail.com, phone: +1-4158306381.",
+      "reference": "Emergency Physician and Chair / Trustee, Wiki Project Med & Wikimedia Foundation (jmh649@gmail.com)."
     }
   ]
 }

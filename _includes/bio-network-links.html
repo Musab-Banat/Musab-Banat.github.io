@@ -8,6 +8,14 @@
 <p class="ui no-bottom"><a href="mailto:{{ site.data.bio.basics.email }}"> <i class="large mail outline icon "></i>{{ site.data.bio.basics.email }}</a></p>
 {% endif %}
 
+{% if site.data.bio.basics.orcid %}
+<p class="ui no-bottom"><a href="https://orcid.org/{{ site.data.bio.basics.orcid }}"> <i class="large university icon "></i>ORCID: {{ site.data.bio.basics.orcid }}</a></p>
+{% endif %}
+
+{% if site.data.bio.basics.scholar %}
+<p class="ui no-bottom"><a href="{{ site.data.bio.basics.scholar }}"> <i class="large graduation icon "></i>Google Scholar</a></p>
+{% endif %}
+
 {% for entry in site.data.bio.basics.profiles %}
      <p class="ui no-bottom"><a href="{{ entry.url }}"> <i class="large {{ entry.network | downcase }} icon "></i>{{ entry.username }}</a></p>
 {% endfor %}

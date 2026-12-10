@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg4)"/>
+  <g stroke="#818cf8" stroke-width="3" opacity="0.75">
+    <line x1="150" y1="180" x2="270" y2="120"/>
+    <line x1="150" y1="180" x2="250" y2="310"/>
+    <line x1="270" y1="120" x2="360" y2="230"/>
+    <line x1="250" y1="310" x2="360" y2="230"/>
+    <line x1="250" y1="310" x2="140" y2="375"/>
+  </g>
+  <circle cx="150" cy="180" r="22" fill="#38bdf8"/>
+  <circle cx="270" cy="120" r="18" fill="#34d399"/>
+  <circle cx="250" cy="310" r="24" fill="#c084fc"/>
+  <circle cx="360" cy="230" r="19" fill="#fbbf24"/>
+  <circle cx="140" cy="375" r="15" fill="#f472b6"/>
+  <rect x="430" y="68" width="320" height="364" rx="14" fill="#0f172a" stroke="#312e81" stroke-width="2" opacity="0.92"/>
+  <text x="456" y="114" fill="#c084fc" font-family="ui-monospace,monospace" font-size="16" font-weight="bold">SEMANTIC WEB &amp; WIKIDATA</text>
+  <text x="456" y="152" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="bold">Biomedical Knowledge Graphs</text>
+  <text x="456" y="186" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="15">SPARQL · ShEx · WikiProject Med</text>
+  <line x1="456" y1="212" x2="724" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <text x="456" y="246" fill="#e2e8f0" font-family="sans-serif" font-size="15">• Semantic Web (2022) COVID-19 KG</text>
+  <text x="456" y="278" fill="#e2e8f0" font-family="sans-serif" font-size="15">• PeerJ CS (2022) Logic Constraints</text>
+  <text x="456" y="310" fill="#e2e8f0" font-family="sans-serif" font-size="15">• WikiJournal of Medicine Editor</text>
+  <text x="456" y="342" fill="#e2e8f0" font-family="sans-serif" font-size="15">• 197,000+ Wikimedia Contributions</text>
+  <rect x="456" y="366" width="268" height="38" rx="8" fill="#1e293b" stroke="#c084fc"/>
+  <text x="590" y="390" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace,monospace" font-size="14" font-weight="bold">Open Biomedical Ontologies</text>
+</svg>
