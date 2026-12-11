@@ -249,10 +249,10 @@
     {
       "name": "Formalized Iwasawa Valuation Pinches, Strict-Selmer Dimensional Collapse, Symplectic Visibility, and Universal Exterior-Power Certificates for Elliptic Curves up to Analytic Rank 5",
       "author": "Mus'ab Banat",
-      "publisher": "GitHub Software & Preprint Release (v1.0.0–v2.0.0)",
+      "publisher": "GitHub Software & Preprint Release (v1.0.0–v3.0.0)",
       "releaseDate": "2026-12-10",
       "website": "https://github.com/Musab-Banat/bsd-higher-rank-lean4",
-      "summary": "19 Lean 4 modules (80 sorry-free theorems, zero custom axioms), kernel-certified Analytic CAP suite (HeightPositivity, Lavrik L^(r) != 0 up to M=2800, MTT q=625), and PARI/GP 72-curve sweep across analytic ranks 2–5."
+      "summary": "22 Lean 4 modules (96 sorry-free theorems, zero custom axioms), exact Peano trapezoid quadrature without q-tables, arbitrary-rank Schneider p-adic regulator CAP, 50-curve rank-2 CAP census + 12 MTT q=625 Bridge-I witnesses, and PARI/GP 72-curve sweep across analytic ranks 2–5."
     },
     {
       "name": "Autonomous Co-Moving R^3 Leray–Navier–Stokes Solvers, Exact Discrete Adjoints, SO(3) Symmetry Comparisons, and 35 Formal Lean 4 Proofs for Vortex-Relay Structures",
